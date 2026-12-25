@@ -1,0 +1,3 @@
+# Standard library is used for all core scripts (urllib, json, xml, pathlib).
+# Optional dev/test runner:
+pytest>=8.0.0

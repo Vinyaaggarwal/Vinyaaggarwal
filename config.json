@@ -1,0 +1,223 @@
+{
+  "os": {
+    "name": "VinyaOS",
+    "version": "1.0.0",
+    "edition": "Developer Edition",
+    "hostname": "vinya@github",
+    "kernel": "Computer Science & Engineering",
+    "distribution": "JIIT Noida",
+    "build": "2027",
+    "shell": "C++ / Python / JavaScript",
+    "runtime": "Backend + AI + Algorithms",
+    "location": "India",
+    "status": "Open to engineering opportunities"
+  },
+  "profile": {
+    "name": "Vinya Aggarwal",
+    "username": "Vinyaaggarwal",
+    "github_url": "https://github.com/Vinyaaggarwal",
+    "profile_repo_url": "https://github.com/Vinyaaggarwal/Vinyaaggarwal",
+    "portfolio_url": "https://portfolio-ten-sigma-2x2lxzzx2r.vercel.app/",
+    "education": "B.Tech Computer Science and Engineering, Jaypee Institute of Information Technology, Noida",
+    "graduation": "2027",
+    "primary_tagline": "Engineering beyond the interface.",
+    "secondary_tagline": "Building the logic, intelligence and infrastructure behind meaningful applications.",
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "AI/ML Developer",
+      "Systems & Algorithm Enthusiast",
+      "Developer Tools Builder"
+    ],
+    "interests": [
+      "Software Engineering",
+      "Backend Engineering",
+      "Algorithms and Systems",
+      "Applied AI and Machine Learning",
+      "Autonomous AI Agents",
+      "Developer Tools",
+      "Full-stack Development"
+    ]
+  },
+  "palette": {
+    "background": "#080D14",
+    "surface": "#111827",
+    "elevated": "#161E2D",
+    "border": "#263244",
+    "primary_accent": "#38BDF8",
+    "secondary_accent": "#A78BFA",
+    "terminal_green": "#4ADE80",
+    "warning_accent": "#FBBF24",
+    "primary_text": "#E2E8F0",
+    "secondary_text": "#94A3B8",
+    "coral": "#FB7185",
+    "indigo": "#818CF8",
+    "teal": "#2DD4BF",
+    "pink": "#F472B6",
+    "orange": "#FB923C"
+  },
+  "exclusions": {
+    "profile_repo": "Vinyaaggarwal",
+    "private_repos": ["Expense-tracker"],
+    "forked_repos": ["forage-midas"]
+  },
+  "featured_applications": [
+    {
+      "id": "tomatolive.service",
+      "name": "Tomato Live",
+      "repo": "Tomato-Live",
+      "url": "https://github.com/Vinyaaggarwal/Tomato-Live",
+      "category": "Backend Infrastructure",
+      "accent": "#FB7185",
+      "icon": "assets/applications/tomatolive.svg",
+      "summary": "Real-time food delivery and dispatch backend with PostgreSQL row-locking concurrency control, Redis Streams async workers, Redis GEO live GPS tracking, SSE streams, and AI tool-calling support."
+    },
+    {
+      "id": "navigator3d.agent",
+      "name": "Autonomous 3D Navigation Agent",
+      "repo": "autonomous-3d-navigation-agent",
+      "url": "https://github.com/Vinyaaggarwal/autonomous-3d-navigation-agent",
+      "category": "Autonomous Intelligence",
+      "accent": "#A78BFA",
+      "icon": "assets/applications/navigator3d.svg",
+      "summary": "LLM-orchestrated 3D drone path planner pairing natural-language constraint parsing with deterministic segment-to-AABB geometry, visibility graphs, 3D A*, and offline pytest validation."
+    },
+    {
+      "id": "internx.service",
+      "name": "InternX",
+      "repo": "InternX",
+      "url": "https://github.com/Vinyaaggarwal/InternX",
+      "category": "Backend and Applied AI",
+      "accent": "#38BDF8",
+      "icon": "assets/applications/internx.svg",
+      "summary": "AI-powered career intelligence platform with FastAPI, MongoDB (Motor), ATS resume scoring, LinUCB contextual bandit job recommendations, PyTorch applicant ranking, and Docker Compose."
+    },
+    {
+      "id": "livesyntax.exe",
+      "name": "Live Syntax",
+      "repo": "Live-Syntax",
+      "url": "https://github.com/Vinyaaggarwal/Live-Syntax",
+      "category": "Developer Tools",
+      "accent": "#FBBF24",
+      "icon": "assets/applications/livesyntax.svg",
+      "summary": "Collaborative React + Socket.IO cloud IDE unified with an AI code translator (DeepSeek-Coder + AST fallback) and WebSocket local execution terminal across 5 languages."
+    },
+    {
+      "id": "pathmaster.exe",
+      "name": "PathMaster Pro",
+      "repo": "PathMaster-Pro",
+      "url": "https://github.com/Vinyaaggarwal/PathMaster-Pro",
+      "category": "Algorithms and Systems",
+      "accent": "#4ADE80",
+      "icon": "assets/applications/pathmaster.svg",
+      "summary": "Cross-platform graph routing ecosystem featuring a C++17 engine (Dijkstra, A*, Bidirectional A*, LRU cache, OSM parser), HTML5 Canvas visualizer (BFS/DFS/traffic), and Python CLI."
+    },
+    {
+      "id": "scamsaathi.ai",
+      "name": "ScamSaathi",
+      "repo": "Voice_Track",
+      "url": "https://github.com/Vinyaaggarwal/Voice_Track",
+      "live_url": "https://voice-track.vercel.app",
+      "category": "Voice AI and Safety",
+      "accent": "#818CF8",
+      "icon": "assets/applications/scamsaathi.svg",
+      "summary": "Multilingual (Hindi & English) voice-enabled AI scam awareness assistant with Whisper transcription, safety-validated analysis, interactive scam drills, and 1930 cyber-fraud guidance."
+    },
+    {
+      "id": "skillbridge.app",
+      "name": "SkillBridge",
+      "repo": "Skill-Bridge",
+      "url": "https://github.com/Vinyaaggarwal/Skill-Bridge",
+      "category": "Full-stack and Real-time Systems",
+      "accent": "#2DD4BF",
+      "icon": "assets/applications/skillbridge.svg",
+      "summary": "MERN-stack platform connecting NGOs and volunteers with JWT role-based access, opportunity & application workflows, dashboards, and real-time Socket.IO messaging."
+    },
+    {
+      "id": "perry.ai",
+      "name": "PERRY",
+      "repo": "Perry",
+      "url": "https://github.com/Vinyaaggarwal/Perry",
+      "category": "Applied AI",
+      "accent": "#F472B6",
+      "icon": "assets/applications/perry.svg",
+      "summary": "Local-first student wellness and productivity assistant combining RoBERTa text emotion detection, OpenCV + TensorFlow facial emotion tracking, Pomodoro focus timer, and website blocking."
+    },
+    {
+      "id": "pricetracker.service",
+      "name": "Price Tracker",
+      "repo": "price-tracker",
+      "url": "https://github.com/Vinyaaggarwal/price-tracker",
+      "category": "Automation and Data Engineering",
+      "accent": "#FB923C",
+      "icon": "assets/applications/pricetracker.svg",
+      "summary": "Full-stack product price and stock monitor using Playwright scraping, Express APIs, Supabase persistence, scrape logs, and a React dashboard."
+    }
+  ],
+  "secondary_applications": [
+    {
+      "name": "urja-meter-api",
+      "url": "https://github.com/Vinyaaggarwal/urja-meter-api",
+      "category": "API Integration",
+      "stack": "Node.js, HMAC, OpenAPI 3, React, TypeScript",
+      "summary": "REST API wrapper for the Urja Meter Ops smart-meter portal with IST-to-UTC normalization, transformer hierarchy, signed exports, and 21 unit/integration tests."
+    },
+    {
+      "name": "real-time-object-tracking-opencv",
+      "url": "https://github.com/Vinyaaggarwal/real-time-object-tracking-opencv",
+      "category": "Computer Vision",
+      "stack": "Python, YOLOv8, ByteTrack, OpenCV, Streamlit",
+      "summary": "Multi-mode (webcam, video, image) object detection and persistent-ID tracking across 80 COCO classes."
+    },
+    {
+      "name": "personalized-news-recommendation",
+      "url": "https://github.com/Vinyaaggarwal/personalized-news-recommendation",
+      "category": "Machine Learning",
+      "stack": "Python, Scikit-learn, TF-IDF, NLTK, Streamlit",
+      "summary": "NLP news recommender using TF-IDF vectorization and cosine similarity with explainable match badges."
+    },
+    {
+      "name": "vera",
+      "url": "https://github.com/Vinyaaggarwal/vera",
+      "category": "Deterministic Decision Engine",
+      "stack": "Python 3.11+, FastAPI, Pydantic v2, Pytest",
+      "summary": "Deterministic merchant growth message engine (magicpin AI Challenge; 42/50 judge score, 41/41 tests) using a 7-stage rule pipeline and regex intent routing."
+    },
+    {
+      "name": "Altern",
+      "url": "https://github.com/Vinyaaggarwal/Altern",
+      "category": "Developer Tools",
+      "stack": "Python, FastAPI, WebSockets, PyTorch, DeepSeek-Coder, PEFT",
+      "summary": "Self-hosted AI code translator (C++, Java, Python, JS, TS) combining an AST/rule engine with local DeepSeek-Coder and WebSocket execution."
+    },
+    {
+      "name": "redrob-ranker-",
+      "url": "https://github.com/Vinyaaggarwal/redrob-ranker-",
+      "category": "Machine Learning",
+      "stack": "Python, PyTorch, SentenceTransformers, Streamlit",
+      "summary": "Two-stage coarse-to-fine candidate ranking engine using all-MiniLM-L6-v2 embeddings, 4-rule honeypot filtering, and multi-dimensional scoring."
+    },
+    {
+      "name": "spend-scope-ai",
+      "url": "https://github.com/Vinyaaggarwal/spend-scope-ai",
+      "category": "Web Prototype",
+      "stack": "TypeScript, Next.js 16, React 19, Tailwind CSS v4",
+      "summary": "Early-stage frontend prototype for auditing team AI tool subscriptions and spend with localStorage persistence."
+    },
+    {
+      "name": "Podcaster_crew",
+      "url": "https://github.com/Vinyaaggarwal/Podcaster_crew",
+      "category": "Uninitialized",
+      "stack": "None (Empty Repository)",
+      "summary": "Empty public repository (0 commits, 0 files at time of audit)."
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://github.com/Vinyaaggarwal/Portfolio",
+      "live_url": "https://portfolio-ten-sigma-2x2lxzzx2r.vercel.app/",
+      "category": "Personal Website",
+      "stack": "React 19, Vite 8, Tailwind CSS v4, Framer Motion, Matter.js",
+      "summary": "Personal developer portfolio website represented as portfolio.exe in the VinyaOS dock."
+    }
+  ]
+}

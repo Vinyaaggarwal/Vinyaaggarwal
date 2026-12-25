@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 64" width="210" height="64" role="img" aria-label="Repository Explorer">
+  <rect x="1" y="1" width="208" height="62" rx="12" fill="#111827" stroke="#263244" stroke-width="1.5"/>
+  <rect x="12" y="12" width="40" height="40" rx="10" fill="#161E2D" stroke="#A78BFA" stroke-width="1.2"/>
+  <path d="M22 25 H30 L33 28 H42 V40 H22 Z" fill="none" stroke="#A78BFA" stroke-width="1.8" stroke-linejoin="round"/>
+  <text x="64" y="29" fill="#E2E8F0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700">explorer.fs</text>
+  <text x="64" y="46" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5">~/projects (18)</text>
+</svg>

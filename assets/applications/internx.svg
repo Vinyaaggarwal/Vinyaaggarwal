@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 145" width="340" height="145" role="img" aria-label="internx.service — InternX">
+  <rect x="1" y="1" width="338" height="143" rx="12" fill="#111827" stroke="#263244" stroke-width="1.5"/>
+  <rect x="1" y="1" width="338" height="4" rx="2" fill="#38BDF8"/>
+  <!-- Icon: Intelligent briefcase -->
+  <rect x="16" y="20" width="52" height="52" rx="10" fill="#161E2D" stroke="#38BDF8" stroke-width="1.2"/>
+  <rect x="27" y="36" width="30" height="22" rx="3.5" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+  <path d="M36 36 V32 H48 V36" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+  <line x1="27" y1="45" x2="57" y2="45" stroke="#38BDF8" stroke-width="1.2"/>
+  <circle cx="42" cy="45" r="3" fill="#4ADE80"/>
+  <!-- Labels -->
+  <text x="80" y="34" fill="#38BDF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">internx.service</text>
+  <text x="80" y="54" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="700">InternX</text>
+  <rect x="80" y="63" width="150" height="18" rx="4" fill="#161E2D" stroke="#263244" stroke-width="1"/>
+  <text x="88" y="76" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10">Backend &amp; Applied AI</text>
+  <text x="16" y="106" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5">Career intelligence with FastAPI, MongoDB,</text>
+  <text x="16" y="123" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5">ATS scoring, LinUCB bandits &amp; PyTorch ranker.</text>
+</svg>

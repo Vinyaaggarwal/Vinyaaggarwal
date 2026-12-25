@@ -1,0 +1,36 @@
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate GitHub contribution snake (dark & light)
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/generated/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#38BDF8&color_dots=#161E2D,#1E3A5F,#2563EB,#38BDF8,#4ADE80
+            assets/generated/github-contribution-grid-snake.svg?palette=github-light&color_snake=#0284C7
+
+      - name: Commit contribution visualization if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/generated/github-contribution-grid-snake*.svg
+          if git diff --staged --quiet; then
+            echo "No contribution snake changes to commit."
+          else
+            git commit -m "chore(contrib): update contribution snake [skip ci]"
+            git push
+          fi

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="VinyaOS geometric circuit monogram logo">
+  <defs>
+    <linearGradient id="vGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#080D14"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer hexagonal/chamfered OS badge -->
+  <rect x="12" y="12" width="216" height="216" rx="32" fill="url(#bgGrad)" stroke="#263244" stroke-width="2.5"/>
+  <rect x="22" y="22" width="196" height="196" rx="24" fill="none" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Subtle circuit grid traces -->
+  <path d="M40 70 H68 L80 82" fill="none" stroke="#263244" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="40" cy="70" r="3.5" fill="#38BDF8"/>
+  <path d="M200 70 H172 L160 82" fill="none" stroke="#263244" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="200" cy="70" r="3.5" fill="#A78BFA"/>
+  <path d="M44 172 H76 L92 156" fill="none" stroke="#263244" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="44" cy="172" r="3.5" fill="#4ADE80"/>
+  <path d="M196 172 H164 L148 156" fill="none" stroke="#263244" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="196" cy="172" r="3.5" fill="#38BDF8"/>
+
+  <!-- Geometric V-shaped monogram -->
+  <path d="M58 58 L90 58 L120 144 L150 58 L182 58 L134 188 L106 188 Z" fill="url(#vGrad)"/>
+  <!-- Inner circuit cutout / trace inside V -->
+  <path d="M74 66 L120 168 L166 66" fill="none" stroke="#080D14" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M74 66 L120 168 L166 66" fill="none" stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray="6 5" stroke-linecap="round"/>
+
+  <!-- Terminal core node at vertex -->
+  <circle cx="120" cy="168" r="6" fill="#080D14" stroke="#4ADE80" stroke-width="2.5"/>
+  <circle cx="120" cy="168" r="2.2" fill="#4ADE80"/>
+  <!-- Top circuit pins -->
+  <circle cx="74" cy="66" r="4" fill="#38BDF8" stroke="#080D14" stroke-width="1.5"/>
+  <circle cx="166" cy="66" r="4" fill="#A78BFA" stroke="#080D14" stroke-width="1.5"/>
+</svg>

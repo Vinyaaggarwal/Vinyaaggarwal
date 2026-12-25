@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 145" width="340" height="145" role="img" aria-label="pricetracker.service — Price Tracker">
+  <rect x="1" y="1" width="338" height="143" rx="12" fill="#111827" stroke="#263244" stroke-width="1.5"/>
+  <rect x="1" y="1" width="338" height="4" rx="2" fill="#FB923C"/>
+  <!-- Icon: Price chart with monitoring indicator -->
+  <rect x="16" y="20" width="52" height="52" rx="10" fill="#161E2D" stroke="#FB923C" stroke-width="1.2"/>
+  <polyline points="26,56 35,44 44,49 56,33" fill="none" stroke="#FB923C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="56" cy="33" r="3.5" fill="#4ADE80"/>
+  <line x1="25" y1="60" x2="58" y2="60" stroke="#263244" stroke-width="1.5"/>
+  <!-- Labels -->
+  <text x="80" y="34" fill="#FB923C" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">pricetracker.service</text>
+  <text x="80" y="54" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="700">Price Tracker</text>
+  <rect x="80" y="63" width="196" height="18" rx="4" fill="#161E2D" stroke="#263244" stroke-width="1"/>
+  <text x="88" y="76" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10">Automation &amp; Data Eng.</text>
+  <text x="16" y="106" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5">Playwright price/stock monitor with Express</text>
+  <text x="16" y="123" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5">APIs, Supabase history, logs &amp; React UI.</text>
+</svg>

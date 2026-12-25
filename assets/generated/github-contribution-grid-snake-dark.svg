@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 130" width="880" height="130" role="img" aria-label="Contribution grid placeholder until GitHub Action runs">
+  <rect x="1" y="1" width="878" height="128" rx="12" fill="#080D14" stroke="#263244" stroke-width="1.5"/>
+  <text x="440" y="56" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700">CONTRIBUTION SNAKE VISUALIZATION</text>
+  <text x="440" y="80" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5">Run GitHub Action "Generate Contribution Snake" to populate live contribution grid.</text>
+</svg>
