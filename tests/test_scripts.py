@@ -58,12 +58,15 @@ def test_svg_generation_produces_valid_xml():
 
     nf_svg = render_neofetch_svg(config, stats)
     sm_svg = render_system_monitor_svg(stats)
+    assert "1 original public repositories" in nf_svg
+    assert "1 original public repositories" in sm_svg
+    assert "TOTAL PUBLIC STARS" not in sm_svg
     assert ET.fromstring(nf_svg).tag.endswith("svg")
     assert ET.fromstring(sm_svg).tag.endswith("svg")
 
 
 def test_all_existing_svgs_are_valid():
     svgs = list((ROOT / "assets").rglob("*.svg"))
-    assert len(svgs) >= 13
+    assert len(svgs) >= 31
     for svg in svgs:
         assert validate_svg(svg) == []

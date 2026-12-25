@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 44" width="1100" height="44" role="img" aria-label="VinyaOS Desktop Status Bar">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 44" width="1100" height="44" role="img" aria-label="VinyaOS v2.0 Unified Desktop Edition Status Bar">
   <rect x="0.5" y="0.5" width="1099" height="43" rx="10" fill="#111827" stroke="#263244" stroke-width="1"/>
   <!-- Left: OS Logo & Title -->
   <rect x="12" y="10" width="24" height="24" rx="6" fill="#161E2D" stroke="#38BDF8" stroke-width="1.2"/>
   <path d="M18 16 L24 28 L30 16" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="46" y="27" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">VinyaOS v1.0.0</text>
-  <text x="166" y="27" fill="#263244" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">|</text>
-  <text x="182" y="27" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Developer Edition</text>
+  <text x="46" y="27" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">VinyaOS v2.0</text>
+  <text x="150" y="27" fill="#263244" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">|</text>
+  <text x="166" y="27" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Unified Desktop Edition</text>
 
   <!-- Center: Active Workspace -->
   <rect x="410" y="10" width="280" height="24" rx="6" fill="#080D14" stroke="#263244" stroke-width="1"/>
-  <text x="550" y="26" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">vinya@github:~/projects</text>
+  <text x="550" y="26" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">vinya@os:~/projects</text>
 
   <!-- Right: System Indicators -->
-  <text x="835" y="26" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">JIIT Noida · 2027</text>
+  <text x="822" y="26" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">JIIT Noida · 2027</text>
   <rect x="975" y="11" width="110" height="22" rx="11" fill="#080D14" stroke="#263244" stroke-width="1"/>
   <circle cx="992" cy="22" r="4" fill="#4ADE80"/>
   <text x="1004" y="26" fill="#4ADE80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">ONLINE</text>

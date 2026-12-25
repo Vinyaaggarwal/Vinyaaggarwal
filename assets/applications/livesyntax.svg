@@ -1,16 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 145" width="340" height="145" role="img" aria-label="livesyntax.exe — Live Syntax">
-  <rect x="1" y="1" width="338" height="143" rx="12" fill="#111827" stroke="#263244" stroke-width="1.5"/>
-  <rect x="1" y="1" width="338" height="4" rx="2" fill="#FBBF24"/>
-  <!-- Icon: Terminal window with code brackets -->
-  <rect x="16" y="20" width="52" height="52" rx="10" fill="#161E2D" stroke="#FBBF24" stroke-width="1.2"/>
-  <rect x="25" y="30" width="34" height="30" rx="4" fill="#080D14" stroke="#FBBF24" stroke-width="1.6"/>
-  <line x1="25" y1="37" x2="59" y2="37" stroke="#FBBF24" stroke-width="1.2"/>
-  <text x="42" y="53" text-anchor="middle" fill="#FBBF24" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700">&lt;/&gt;</text>
-  <!-- Labels -->
-  <text x="80" y="34" fill="#FBBF24" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">livesyntax.exe</text>
-  <text x="80" y="54" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="700">Live Syntax</text>
-  <rect x="80" y="63" width="118" height="18" rx="4" fill="#161E2D" stroke="#263244" stroke-width="1"/>
-  <text x="88" y="76" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10">Developer Tools</text>
-  <text x="16" y="106" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5">Collaborative cloud IDE + AI code translator</text>
-  <text x="16" y="123" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5">(DeepSeek-Coder / AST) &amp; WebSocket terminal.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 160" width="360" height="160" role="img" aria-label="livesyntax.exe — Live Syntax">
+  <rect x="1" y="1" width="358" height="158" rx="12" fill="#111827" stroke="#263244" stroke-width="1.5"/>
+  <rect x="1" y="1" width="358" height="4" rx="2" fill="#FBBF24"/>
+  <circle cx="338" cy="24" r="3.5" fill="#4ADE80"/>
+  <rect x="18" y="20" width="54" height="54" rx="10" fill="#161E2D" stroke="#FBBF24" stroke-width="1.3"/>
+  <rect x="27" y="31" width="36" height="32" rx="4" fill="#080D14" stroke="#FBBF24" stroke-width="1.6"/>
+  <line x1="27" y1="38" x2="63" y2="38" stroke="#FBBF24" stroke-width="1.2"/>
+  <text x="45" y="55" text-anchor="middle" fill="#FBBF24" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13.5" font-weight="700">&lt;/&gt;</text>
+  <text x="84" y="34" fill="#FBBF24" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700">livesyntax.exe</text>
+  <text x="84" y="56" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="700">Live Syntax</text>
+  <rect x="84" y="65" width="124" height="19" rx="4" fill="#161E2D" stroke="#263244" stroke-width="1"/>
+  <text x="92" y="78" fill="#94A3B8" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Developer Tools</text>
+  <text x="18" y="114" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5">Collaborative cloud IDE + AI code translator</text>
+  <text x="18" y="133" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5">(DeepSeek-Coder / AST) &amp; WebSocket terminal.</text>
 </svg>
